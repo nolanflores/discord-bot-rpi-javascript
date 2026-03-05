@@ -69,7 +69,7 @@ I run this program with systemd in order to restart the program should it fail. 
 ## Built With
 
 * Javascript - Programming language used
-* Nodejs - Runtime environment
+* [Nodejs](https://nodejs.org) - Runtime environment
 * [WS](https://github.com/websockets/ws) - Nodejs WebSocket library
 * [Axios](https://github.com/axios/axios) - Javascript HTTP client
 * [dotenv](https://github.com/motdotla/dotenv) - Environment variables
